@@ -30,6 +30,7 @@ _Last reviewed: November 2026. Check vendor release notes for current status._
 - **Palantir Ontology** — explicitly modeled objects, properties, links and actions for operational workflows. [Docs](https://www.palantir.com/docs/foundry/ontology/overview/)
 - **Microsoft Fabric IQ** — business entities and ontology built around OneLake and Power BI semantic models. [Docs](https://learn.microsoft.com/fabric/iq/overview)
 - **Google Knowledge Catalog** — metadata, glossary, lineage and verified queries exposed to agents. [Docs](https://docs.cloud.google.com/knowledge-catalog/docs)
+- **ClickHouse Loom** — self-hosted context server for coding agents; a team vocabulary of entity types, relations and attributes with usage notes and code refs, kept as a YAML file planned and applied through pull requests. Open source (Apache-2.0). [Docs](https://loom.clickhouse.com/docs/features/team-vocabulary)
 
 ### Semantic layers
 - **Snowflake Semantic Views** — logical tables, relationships, dimensions and metrics for Cortex. [Docs](https://docs.snowflake.com/en/user-guide/views-semantic/overview)
